@@ -1,8 +1,8 @@
 # Lock the Character, Lock the Look
 
-![make.fun](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976.svg)
-![rank](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976/karmilanerila/lock-character-look/rank.svg)
-![reward](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976/karmilanerila/lock-character-look/reward.svg)
+[![make.fun](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976.svg)](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976)
+[![rank](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976/karmilanerila/lock-character-look/rank.svg)](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976/leaderboard)
+[![reward](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976/karmilanerila/lock-character-look/reward.svg)](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976)
 
 A program that writes one reusable AI video formula (983 characters) for a short
 animated story: an original character (Nara) locked by a verbatim identity string,
